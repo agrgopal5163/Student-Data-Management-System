@@ -1,0 +1,28 @@
+C:\Users\gopal\source\repos\StudentDataManagement\StudentDataManagement\bin\Debug\net8.0\StudentDataManagement.exe
+C:\Users\gopal\source\repos\StudentDataManagement\StudentDataManagement\bin\Debug\net8.0\StudentDataManagement.deps.json
+C:\Users\gopal\source\repos\StudentDataManagement\StudentDataManagement\bin\Debug\net8.0\StudentDataManagement.runtimeconfig.json
+C:\Users\gopal\source\repos\StudentDataManagement\StudentDataManagement\bin\Debug\net8.0\StudentDataManagement.dll
+C:\Users\gopal\source\repos\StudentDataManagement\StudentDataManagement\bin\Debug\net8.0\StudentDataManagement.pdb
+C:\Users\gopal\source\repos\StudentDataManagement\StudentDataManagement\obj\Debug\net8.0\StudentDataManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gopal\source\repos\StudentDataManagement\StudentDataManagement\obj\Debug\net8.0\StudentDataManagement.AssemblyInfoInputs.cache
+C:\Users\gopal\source\repos\StudentDataManagement\StudentDataManagement\obj\Debug\net8.0\StudentDataManagement.AssemblyInfo.cs
+C:\Users\gopal\source\repos\StudentDataManagement\StudentDataManagement\obj\Debug\net8.0\StudentDataManagement.csproj.CoreCompileInputs.cache
+C:\Users\gopal\source\repos\StudentDataManagement\StudentDataManagement\obj\Debug\net8.0\StudentDataManagement.dll
+C:\Users\gopal\source\repos\StudentDataManagement\StudentDataManagement\obj\Debug\net8.0\refint\StudentDataManagement.dll
+C:\Users\gopal\source\repos\StudentDataManagement\StudentDataManagement\obj\Debug\net8.0\StudentDataManagement.pdb
+C:\Users\gopal\source\repos\StudentDataManagement\StudentDataManagement\obj\Debug\net8.0\StudentDataManagement.genruntimeconfig.cache
+C:\Users\gopal\source\repos\StudentDataManagement\StudentDataManagement\obj\Debug\net8.0\ref\StudentDataManagement.dll
+d:\ISMT college\1st trimister\CET137 Introduction to programming\Assignment1_Gopal_Prasad_Agrahari\StudentDataManagement\bin\Debug\net8.0\StudentDataManagement.exe
+d:\ISMT college\1st trimister\CET137 Introduction to programming\Assignment1_Gopal_Prasad_Agrahari\StudentDataManagement\bin\Debug\net8.0\StudentDataManagement.deps.json
+d:\ISMT college\1st trimister\CET137 Introduction to programming\Assignment1_Gopal_Prasad_Agrahari\StudentDataManagement\bin\Debug\net8.0\StudentDataManagement.runtimeconfig.json
+d:\ISMT college\1st trimister\CET137 Introduction to programming\Assignment1_Gopal_Prasad_Agrahari\StudentDataManagement\bin\Debug\net8.0\StudentDataManagement.dll
+d:\ISMT college\1st trimister\CET137 Introduction to programming\Assignment1_Gopal_Prasad_Agrahari\StudentDataManagement\bin\Debug\net8.0\StudentDataManagement.pdb
+d:\ISMT college\1st trimister\CET137 Introduction to programming\Assignment1_Gopal_Prasad_Agrahari\StudentDataManagement\obj\Debug\net8.0\StudentDataManagement.GeneratedMSBuildEditorConfig.editorconfig
+d:\ISMT college\1st trimister\CET137 Introduction to programming\Assignment1_Gopal_Prasad_Agrahari\StudentDataManagement\obj\Debug\net8.0\StudentDataManagement.AssemblyInfoInputs.cache
+d:\ISMT college\1st trimister\CET137 Introduction to programming\Assignment1_Gopal_Prasad_Agrahari\StudentDataManagement\obj\Debug\net8.0\StudentDataManagement.AssemblyInfo.cs
+d:\ISMT college\1st trimister\CET137 Introduction to programming\Assignment1_Gopal_Prasad_Agrahari\StudentDataManagement\obj\Debug\net8.0\StudentDataManagement.csproj.CoreCompileInputs.cache
+d:\ISMT college\1st trimister\CET137 Introduction to programming\Assignment1_Gopal_Prasad_Agrahari\StudentDataManagement\obj\Debug\net8.0\StudentDataManagement.dll
+d:\ISMT college\1st trimister\CET137 Introduction to programming\Assignment1_Gopal_Prasad_Agrahari\StudentDataManagement\obj\Debug\net8.0\refint\StudentDataManagement.dll
+d:\ISMT college\1st trimister\CET137 Introduction to programming\Assignment1_Gopal_Prasad_Agrahari\StudentDataManagement\obj\Debug\net8.0\StudentDataManagement.pdb
+d:\ISMT college\1st trimister\CET137 Introduction to programming\Assignment1_Gopal_Prasad_Agrahari\StudentDataManagement\obj\Debug\net8.0\StudentDataManagement.genruntimeconfig.cache
+d:\ISMT college\1st trimister\CET137 Introduction to programming\Assignment1_Gopal_Prasad_Agrahari\StudentDataManagement\obj\Debug\net8.0\ref\StudentDataManagement.dll
